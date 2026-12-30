@@ -1,0 +1,15 @@
+# Python environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Original datasets
+dataset/
+
+# Processed datasets
+processed_dataset/
+
+# Temporary files
+*.tmp
